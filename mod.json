@@ -1,10 +1,11 @@
 {
   "id": "pink_bat_invisible_power_fix",
   "name": "Pink Bat Invisible Power Fix",
-  "description": "What the mod does, in one line.",
-  "version": "0.1.0",
-  "author": "Ricardo-Bertolotti",
-  "api": "1.0",
+  "description": "Shows the pink bat's invisible freezing ice bolts.",
+  "version": "1.0.0",
+  "author": "RB7",
+  "api": "1.6",
   "entry": "Main",
-  "uses": []
+  "uses": ["extends"],
+  "drh": "19"
 }
