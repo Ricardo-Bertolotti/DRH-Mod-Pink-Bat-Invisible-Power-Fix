@@ -1,11 +1,11 @@
 {
   "id": "pink_bat_invisible_power_fix",
   "name": "Pink Bat Invisible Power Fix",
-  "description": "Shows the pink bat's invisible freezing ice bolts.",
-  "version": "1.0.0",
+  "description": "Shows the pink bat's invisible ice bolts and area freeze.",
+  "version": "1.1.0",
   "author": "RB7",
-  "api": "1.6",
+  "api": "1.7",
   "entry": "Main",
   "uses": ["extends"],
-  "drh": "19"
+  "drh": "20"
 }
